@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51魔改免费短剧_短剧合集资源站_免费追剧在线观看</title>
+<meta name="description" content="51魔改免费短剧聚合站，提供魔改短剧合集、免费短剧在线观看与每日更新榜单，覆盖逆袭、悬疑、古装与现代都市题材，无需付费即可畅看。">
+<meta name="keywords" content="51魔改免费短剧,魔改短剧,免费短剧,短剧合集,在线追剧">
+<meta name="author" content="51魔改免费短剧">
+<meta property="og:type" content="website">
+<meta property="og:title" content="51魔改免费短剧_短剧合集资源站_免费追剧在线观看">
+<meta property="og:description" content="51魔改免费短剧聚合站，魔改短剧合集与每日更新榜单，免费短剧在线观看。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231b2a54'/><text x='32' y='44' font-size='30' text-anchor='middle' fill='%23ffb84d' font-family='Arial' font-weight='bold'>51</text></svg>">
+<style>
+:root{
+  --brand:#1b2a54;
+  --brand-2:#2f4bbf;
+  --brand-3:#4a63e0;
+  --accent:#ffb84d;
+  --accent-2:#ff8a3d;
+  --ink:#141a2b;
+  --ink-2:#3a4460;
+  --ink-3:#6b7592;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --line:#dfe4f2;
+  --ok:#12a150;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(27,42,84,.08);
+  --shadow-lg:0 18px 50px rgba(27,42,84,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:#ffd79a;color:#141a2b}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,3.2vw,2.1rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,2vw,1.28rem);color:var(--ink)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(27,42,84,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.topbar .wrap{display:flex;align-items:center;gap:1rem;height:64px}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;color:#fff;font-size:1.12rem;letter-spacing:.3px;white-space:nowrap;
+}
+.logo span.badge{
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  color:#241a05;border-radius:8px;padding:.05em .42em;font-size:.82rem;font-weight:800;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  color:#dbe2f7;padding:.45rem .72rem;border-radius:10px;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.nav a.active{background:var(--brand-3);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.searchbox{
+  display:flex;align-items:center;background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.2rem .3rem;
+}
+.searchbox input{
+  background:transparent;border:0;color:#fff;font-size:.9rem;padding:.35rem .55rem;width:150px;outline:none;
+}
+.searchbox input::placeholder{color:#b9c3e4}
+.searchbox button{
+  border:0;cursor:pointer;background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  color:#241a05;font-weight:700;border-radius:9px;padding:.32rem .75rem;font-size:.86rem;
+}
+.searchbox button:hover{filter:brightness(1.06)}
+
+@media (max-width:1024px){
+  .searchbox input{width:118px}
+  .nav a{padding:.4rem .55rem;font-size:.88rem}
+}
+@media (max-width:768px){
+  .topbar .wrap{height:60px;flex-wrap:nowrap}
+  .nav-toggle{display:block}
+  .searchbox{display:none}
+  .nav{
+    position:fixed;top:60px;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#16224a;padding:.5rem .8rem 1rem;
+    max-height:0;overflow:hidden;opacity:0;
+    transition:max-height .32s ease,opacity .25s ease;
+    border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .nav.open{max-height:70vh;overflow:auto;opacity:1}
+  .nav a{padding:.72rem .6rem;border-bottom:1px solid rgba(255,255,255,.08);border-radius:8px}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#101a3a 0%,#1b2a54 45%,#2f4bbf 100%);
+  color:#fff;padding:clamp(2.4rem,7vw,5rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(255,184,77,.35),transparent 66%);pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3rem);color:#fff;letter-spacing:.5px}
+.hero h1 em{font-style:normal;background:linear-gradient(135deg,var(--accent),#ffd79a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:#cfd8f5;font-size:clamp(1rem,1.6vw,1.1rem);max-width:46ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem}
+.hero-tags span{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);
+  padding:.28rem .8rem;border-radius:999px;font-size:.85rem;color:#e6ecff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:12px;padding:.72rem 1.35rem;font-weight:700;font-size:.96rem;
+  border:0;cursor:pointer;transition:transform .18s,box-shadow .18s,filter .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#241a05;box-shadow:0 10px 26px rgba(255,138,61,.34)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn:active{transform:translateY(0)}
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{color:#ffd79a;font-size:1rem;margin-bottom:.8rem;letter-spacing:1px}
+.mini-list{display:grid;gap:.55rem}
+.mini-list a{
+  display:flex;justify-content:space-between;gap:.6rem;color:#e8eeff;
+  background:rgba(255,255,255,.08);padding:.55rem .75rem;border-radius:10px;font-size:.9rem;
+  transition:background .2s,transform .2s;
+}
+.mini-list a:hover{background:rgba(255,184,77,.24);color:#fff;text-decoration:none;transform:translateX(3px)}
+.mini-list a small{color:#a9b6e0;white-space:nowrap}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.8rem;margin-bottom:1.4rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand-2);background:#e6ebfb;border-radius:999px;padding:.2rem .8rem;margin-bottom:.5rem;
+}
+.sec-head p{margin:0;color:var(--ink-3);font-size:.96rem;max-width:66ch}
+.chip-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.38rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 18px rgba(27,42,84,.22)}
+.empty-tip{
+  display:none;background:#fff8e8;border:1px dashed var(--accent-2);color:#7a4a06;
+  padding:.9rem 1.1rem;border-radius:12px;font-size:.92rem;
+}
+.empty-tip.show{display:block}
+
+/* 卡片网格 */
+.grid{
+  display:grid;gap:1.1rem;
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d3f4}
+.card .thumb{position:relative;aspect-ratio:16/9;background:#e9edf9;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(27,42,84,.86);color:#fff;
+  font-size:.74rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card .hot{
+  position:absolute;top:.6rem;right:.6rem;background:var(--accent);color:#3a2600;
+  font-size:.74rem;font-weight:800;padding:.16rem .55rem;border-radius:999px;
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.02rem;margin-bottom:.35rem}
+.card-body p{font-size:.86rem;color:var(--ink-3);margin-bottom:.8rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--ink-3)}
+.card-actions{display:flex;gap:.5rem;margin-top:.75rem}
+.act{
+  border:1px solid var(--line);background:#f7f9ff;color:var(--ink-2);
+  border-radius:10px;padding:.34rem .68rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand-3);color:var(--brand-2);background:#eef2ff}
+.act.liked{background:#ffe9ec;border-color:#ff9aa8;color:#c0243c}
+.act.saved{background:#e8f6ee;border-color:#8fd9ae;color:var(--ok)}
+
+/* 榜单 */
+.rank-wrap{display:grid;grid-template-columns:1.4fr .9fr;gap:1.4rem}
+@media (max-width:900px){.rank-wrap{grid-template-columns:1fr}}
+.rank-list{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.6rem 1rem;box-shadow:var(--shadow)}
+.rank-item{
+  display:flex;gap:.9rem;align-items:center;padding:.75rem 0;border-bottom:1px solid var(--line);
+}
+.rank-item:last-child{border-bottom:0}
+.rank-no{
+  width:30px;height:30px;flex:0 0 30px;border-radius:9px;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;background:#eef2ff;color:var(--brand-2);
+}
+.rank-item:nth-child(1) .rank-no{background:linear-gradient(135deg,#ffb84d,#ff8a3d);color:#3a2600}
+.rank-item:nth-child(2) .rank-no{background:#dfe6fb;color:#20306b}
+.rank-item:nth-child(3) .rank-no{background:#f3e0cf;color:#7a4a1a}
+.rank-item h4{font-size:.96rem;margin:0 0 .1rem}
+.rank-item small{color:var(--ink-3);font-size:.8rem}
+.rank-item .score{margin-left:auto;font-weight:800;color:var(--accent-2);font-size:.92rem}
+.aside-box{background:linear-gradient(160deg,#1b2a54,#2f4bbf);color:#fff;border-radius:var(--radius);padding:1.3rem 1.2rem}
+.aside-box h3{color:#ffd79a}
+.aside-box p{color:#d3dcf6;font-size:.9rem}
+.aside-box ul{margin:0;padding-left:1.1rem;color:#d3dcf6;font-size:.9rem}
+.aside-box li{margin-bottom:.4rem}
+
+/* 关于 + 数据 */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);margin-top:1.3rem;
+}
+.stat{text-align:center}
+.stat strong{display:block;font-size:clamp(1.5rem,3.4vw,2rem);color:var(--brand-2);letter-spacing:.5px}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+
+/* 资讯列表 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.1rem}
+.news{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.15rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.news:hover{transform:translateY(-4px);border-color:#c9d3f4}
+.news .date{font-size:.78rem;color:var(--accent-2);font-weight:800;letter-spacing:.5px}
+.news h3{margin:.35rem 0 .5rem;font-size:1.02rem}
+.news p{font-size:.9rem;color:var(--ink-3);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.2rem 1rem;box-shadow:var(--shadow);transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-3)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand-2);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding-bottom:.9rem;margin:0;font-size:.92rem}
+
+/* 评论区 */
+.comment-form{display:grid;gap:.7rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow)}
+.comment-form textarea{
+  width:100%;min-height:92px;resize:vertical;border:1px solid var(--line);
+  border-radius:12px;padding:.7rem .8rem;font:inherit;color:var(--ink);background:#fbfcff;
+}
+.comment-form textarea:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px #e2e8ff}
+.comment-list{margin-top:1rem;display:grid;gap:.8rem}
+.comment{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:12px;padding:.85rem 1rem;box-shadow:var(--shadow);
+}
+.comment .who{font-size:.86rem;font-weight:700;color:var(--brand)}
+.comment .when{font-size:.78rem;color:var(--ink-3);margin-left:.5rem}
+.comment p{margin:.3rem 0 0;font-size:.92rem}
+
+/* 页脚 */
+footer{background:#101a3a;color:#c6d0f0;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem}
+footer h3{color:#fff;font-size:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:768px){.foot-grid{grid-template-columns:1fr}}
+footer a{color:#a8b6e8}
+footer a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8d9ccb;
+}
+.foot-bottom .links{display:flex;flex-wrap:wrap;gap:1rem}
+
+/* 浮动控件 */
+.float-btns{position:fixed;right:1rem;bottom:1.2rem;display:grid;gap:.6rem;z-index:70}
+.fab{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);display:grid;place-items:center;transition:transform .2s,background .2s;
+}
+.fab:hover{transform:translateY(-3px);background:#eef2ff}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s,transform .2s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141a2b;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(12,20,44,.62);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal.show{display:flex}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin-bottom:.6rem;color:var(--brand)}
+.modal-card .close{
+  float:right;background:#f0f3fd;border:0;border-radius:9px;width:32px;height:32px;
+  cursor:pointer;color:var(--ink-2);font-size:1rem;
+}
+.modal-card form{display:grid;gap:.7rem;margin-top:.4rem}
+.modal-card input,.modal-card select{
+  border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;font:inherit;
+}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="51魔改免费短剧 首页">
+      51魔改免费短剧<span class="badge">免费在线</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#hot" class="nav-link">热门魔改短剧</a>
+      <a href="#rank" class="nav-link">追剧榜单</a>
+      <a href="#guide" class="nav-link">选剧指南</a>
+      <a href="#news" class="nav-link">短剧资讯</a>
+      <a href="#faq" class="nav-link">常见问题</a>
+      <a href="#talk" class="nav-link">观剧交流</a>
+      <span class="searchbox">
+        <input type="search" id="siteSearch" placeholder="搜索短剧名/标签" aria-label="搜索短剧">
+        <button type="button" id="siteSearchBtn">搜索</button>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>51魔改免费短剧：把每一条片段都剪成高能追剧体验</h1>
+        <p class="lead">这里聚合了 51魔改免费短剧 的每日更新合集：魔改短剧、免费短剧在线观看、逆袭与悬疑双线并行。打开网页即可筛选题材、查看热度，收藏后自动记住你的追剧清单。</p>
+        <div class="hero-tags">
+          <span>魔改短剧合集</span>
+          <span>免费短剧在线观看</span>
+          <span>每日更新榜单</span>
+          <span>逆袭 · 悬疑 · 古装</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">进入魔改短剧库</a>
+          <a class="btn btn-ghost" href="#guide">先看选剧指南</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="今日精选热度">
+        <h2>今日高能片段</h2>
+        <div class="mini-list">
+          <a href="#hot">重整家族后我成了掌权人 <small>热度 98</small></a>
+          <a href="#hot">午夜便利店谜案 <small>热度 95</small></a>
+          <a href="#hot">藏地古镇的第七扇门 <small>热度 93</small></a>
+          <a href="#hot">重生回到合同签署日 <small>热度 91</small></a>
+          <a href="#hot">古装县令的现代账本 <small>热度 89</small></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 热门魔改短剧 -->
+  <section id="hot" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">HOT 魔改短剧</span>
+          <h2>51魔改免费短剧 · 今日更新片单</h2>
+          <p>按题材筛选你喜欢的魔改短剧，也可以直接输入片名检索，筛选结果会立刻在下方片单中呈现。</p>
+        </div>
+      </div>
+
+      <div class="chip-row" id="chipRow" role="group" aria-label="题材筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="逆袭">逆袭</button>
+        <button class="chip" data-tag="悬疑">悬疑</button>
+        <button class="chip" data-tag="古装">古装</button>
+        <button class="chip" data-tag="都市">都市</button>
+        <button class="chip" data-tag="奇幻">奇幻</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的短剧，换个关键词试试，例如“逆袭”“悬疑”或“午夜”。</p>
+
+      <div class="grid" id="dramaGrid">
+        <article class="card" data-tag="逆袭" data-title="重整家族后我成了掌权人">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=720&q=70" alt="重整家族后我成了掌权人 短剧宣传画面" loading="lazy">
+            <span class="tag">逆袭</span><span class="hot">热度 98</span>
+          </div>
+          <div class="card-body">
+            <h3>重整家族后我成了掌权人</h3>
+            <p>落魄大小姐回家夺权，用三场谈判重组家族企业，节奏紧凑的魔改短剧代表作。</p>
+            <div class="card-meta"><span>第 24 集完结</span><span>免费观看</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">赞 <span class="like-num">126</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="午夜便利店谜案">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=720&q=70" alt="午夜便利店谜案 悬疑短剧夜间场景" loading="lazy">
+            <span class="tag">悬疑</span><span class="hot">热度 95</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜便利店谜案</h3>
+            <p>凌晨三点进门的客人从不重复，店员用监控日志找出了隐藏的规律。</p>
+            <div class="card-meta"><span>第 18 集连载</span><span>免费观看</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">赞 <span class="like-num">98</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古装" data-title="藏地古镇的第七扇门">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=720&q=70" alt="藏地古镇的第七扇门 古装短剧古镇画面" loading="lazy">
+            <span class="tag">古装</span><span class="hot">热度 93</span>
+          </div>
+          <div class="card-body">
+            <h3>藏地古镇的第七扇门</h3>
+            <p>古镇的六扇门通向人间，第七扇门之后的秘密，只有守夜人知道。</p>
+            <div class="card-meta"><span>第 30 集完结</span><span>免费观看</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">赞 <span class="like-num">87</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="重生回到合同签署日">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=720&q=70" alt="重生回到合同签署日 都市短剧办公室画面" loading="lazy">
+            <span class="tag">都市</span><span class="hot">热度 91</span>
+          </div>
+          <div class="card-body">
+            <h3>重生回到合同签署日</h3>
+            <p>一次签字毁掉半生，她带着记忆回到上午十点，改写整条职场线。</p>
+            <div class="card-meta"><span>第 20 集完结</span><span>免费观看</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">赞 <span class="like-num">79</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古装" data-title="古装县令的现代账本">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=720&q=70" alt="古装县令的现代账本 短剧古风院落画面" loading="lazy">
+            <span class="tag">古装</span><span class="hot">热度 89</span>
+          </div>
+          <div class="card-body">
+            <h3>古装县令的现代账本</h3>
+            <p>新上任的县令用复式记账法查出粮仓亏空，笑点与反转齐飞。</p>
+            <div class="card-meta"><span>第 16 集连载</span><span>免费观看</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">赞 <span class="like-num">72</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="奇幻" data-title="我在雨夜交换了身份">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=720&q=70" alt="我在雨夜交换了身份 奇幻短剧雨夜镜头" loading="lazy">
+            <span class="tag">奇幻</span><span class="hot">热度 86</span>
+          </div>
+          <div class="card-body">
+            <h3>我在雨夜交换了身份</h3>
+            <p>一场暴雨让两个陌生人互换人生，各自都要替对方扛住一场危机。</p>
+            <div class="card-meta"><span>第 22 集完结</span><span>免费观看</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">赞 <span class="like-num">65</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="逆袭" data-title="修车厂老板的逆风局">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=720&q=70" alt="修车厂老板的逆风局 短剧修理车间画面" loading="lazy">
+            <span class="tag">逆袭</span><span class="hot">热度 84</span>
+          </div>
+          <div class="card-body">
+            <h3>修车厂老板的逆风局</h3>
+            <p>被人退租的小厂一夜间接到大单，老板决定把每一单都做成口碑。</p>
+            <div class="card-meta"><span>第 14 集连载</span><span>免费观看</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">赞 <span class="like-num">58</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="深夜食堂的第九张单">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=720&q=70" alt="深夜食堂的第九张单 都市短剧餐台画面" loading="lazy">
+            <span class="tag">都市</span><span class="hot">热度 82</span>
+          </div>
+          <div class="card-body">
+            <h3>深夜食堂的第九张单</h3>
+            <p>每一张手写单据对应一个归还心愿的故事，最后一单写着自己的名字。</p>
+            <div class="card-meta"><span>第 12 集连载</span><span>免费观看</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">赞 <span class="like-num">51</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="旧楼里的第十三封信">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=720&q=70" alt="旧楼里的第十三封信 悬疑短剧书信特写" loading="lazy">
+            <span class="tag">悬疑</span><span class="hot">热度 80</span>
+          </div>
+          <div class="card-body">
+            <h3>旧楼里的第十三封信</h3>
+            <p>拆迁前最后一夜，承包工头在墙缝里发现了一封无署名的求助信。</p>
+            <div class="card-meta"><span>第 15 集完结</span><span>免费观看</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">赞 <span class="like-num">46</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section id="rank" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">RANKING</span>
+          <h2>51魔改免费短剧热度榜与追剧节奏</h2>
+          <p>榜单每天上午更新，综合完播率、收藏量与评论互动生成，帮助你快速挑出值得一口气看完的魔改短剧。</p>
+        </div>
+      </div>
+      <div class="rank-wrap">
+        <div class="rank-list">
+          <div class="rank-item"><span class="rank-no">1</span><div><h4>重整家族后我成了掌权人</h4><small>逆袭 / 家族线 / 24 集完结</small></div><span class="score">98.4</span></div>
+          <div class="rank-item"><span class="rank-no">2</span><div><h4>午夜便利店谜案</h4><small>悬疑 / 单元剧 / 连载中</small></div><span class="score">95.1</span></div>
+          <div class="rank-item"><span class="rank-no">3</span><div><h4>藏地古镇的第七扇门</h4><small>古装 / 探秘 / 30 集完结</small></div><span class="score">93.6</span></div>
+          <div class="rank-item"><span class="rank-no">4</span><div><h4>重生回到合同签署日</h4><small>都市 / 职场 / 20 集完结</small></div><span class="score">91.2</span></div>
+          <div class="rank-item"><span class="rank-no">5</span><div><h4>古装县令的现代账本</h4><small>古装 / 轻喜剧 / 连载中</small></div><span class="score">89.0</span></div>
+          <div class="rank-item"><span class="rank-no">6</span><div><h4>我在雨夜交换了身份</h4><small>奇幻 / 双线叙事 / 完结</small></div><span class="score">86.7</span></div>
+          <div class="rank-item"><span class="rank-no">7</span><div><h4>修车厂老板的逆风局</h4><small>逆袭 / 现实向 / 连载中</small></div><span class="score">84.3</span></div>
+        </div>
+        <aside class="aside-box">
+          <h3>追剧小提示</h3>
+          <p>榜单只作为选剧顺序的参考，真正决定观感的还是题材偏好。建议先从你想看的情绪入手：</p>
+          <ul>
+            <li>想要爽感，优先看逆袭题材的两部高分短剧；</li>
+            <li>想要烧脑，先看悬疑线的单元结构作品；</li>
+            <li>想放松，古装轻喜剧与奇幻向更合适；</li>
+            <li>看完记得收藏，方便明天继续追更新。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 选剧指南 -->
+  <section id="guide" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">GUIDE</span>
+          <h2>怎么在 51魔改免费短剧里高效选到想看的剧</h2>
+          <p>短剧节奏快、题材密，先建立自己的筛选标准，比逐个点开更省时间。</p>
+        </div>
+      </div>
+      <h3>一、先看节奏，再挑题材</h3>
+      <p>魔改短剧的共同特征是前 30 秒抛冲突、第一集结尾留钩子。选剧时可以留意片单里的集数与状态：完结作品适合一口气看完，连载作品更新稳定，更适合每天固定时段追更。热度值只代表大众偏好，如果你偏爱慢热的叙事，可以把注意力放在简介里的“双线”“单元”这类字样上。</p>
+      <h3>二、用标签筛选替代漫无目的浏览</h3>
+      <p>页面顶部的题材筛选支持逆袭、悬疑、古装、都市、奇幻五个入口。点击标签后片单会即时收缩，再配合搜索框输入关键词，就能把想要的短剧范围压到几部以内。搜索支持片名与标签名称，清空输入框即可恢复全部片单，筛选不会跳页、不会丢失你的浏览位置。</p>
+      <h3>三、把“追剧清单”当成第二屏幕</h3>
+      <p>每张片单卡片下方都有收藏按钮。点亮后按钮会变为已收藏状态，方便你回看时快速定位。点赞数同样是判断作品受欢迎程度的直观信号，点赞与收藏的数据会立即反映在按钮上，无需刷新页面。</p>
+      <h3>四、注意题材之外的画面与配乐</h3>
+      <p>同一部魔改短剧，剪辑版本不同，观感差异会很明显。判断是否值得继续追，可以观察镜头是否在关键情绪点停住、配乐是否过度铺满、字幕与对话是否对齐。这些细节往往比简介更能说明制作方是否用心。若在追剧过程中遇到播放顺序混乱，可以回到剧情节点重新从当前集开始观看。</p>
+      <h3>五、合理安排追剧时间</h3>
+      <p>免费短剧的更新往往集中在晚间档，单集时长通常在两到四分钟。与其攒很久一次看完，不如把每天固定半小时留给追剧，既能跟上更新节奏，也不至于打乱作息。遇到特别想留存的片段，可以截图保存；若想反复比对剧情，逐集回看时建议记录关键反转点，避免在长线反转里丢失线索。</p>
+      <div class="stats">
+        <div class="stat"><strong>1860+</strong><span>累计收录魔改短剧</span></div>
+        <div class="stat"><strong>每日 20 部</strong><span>免费短剧上新</span></div>
+        <div class="stat"><strong>5 大题材</strong><span>覆盖主流偏好</span></div>
+        <div class="stat"><strong>24 小时</strong><span>在线观看不设限</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">NEWS</span>
+          <h2>魔改短剧动态与行业观察</h2>
+          <p>关于免费短剧的更新节奏、剪辑方式和观众口味变化，最近的几条观察记录。</p>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <div class="date">2026-12-03</div>
+          <h3>短剧单集时长继续压缩，三分钟成新常态</h3>
+          <p>近期上线的魔改短剧普遍把单集压到两分半到三分钟之间，节奏更快、钩子更密。观众对“拖沓”的容忍度显著下降，开头十秒内没有冲突的作品完播率明显偏低。</p>
+        </article>
+        <article class="news">
+          <div class="date">2026-12-01</div>
+          <h3>逆袭题材仍占基本面，但悬疑短剧增速最快</h3>
+          <p>从近一个月的收藏数据看，逆袭类依然稳居首位，悬疑与单元叙事的增速更为突出，尤其在年轻观众中间，悬念型结尾被讨论得最多。</p>
+        </article>
+        <article class="news">
+          <div class="date">2026-11-28</div>
+          <h3>免费短剧的观看习惯：晚间十点出现第二高峰</h3>
+          <p>除了传统的晚间八点到九点，十点前后出现了新的观剧小高峰。许多观众习惯在一天结束前追完两到三集，再决定是否收藏继续跟更。</p>
+        </article>
+        <article class="news">
+          <div class="date">2026-11-25</div>
+          <h3>魔改剪辑的两种取向：加速爽感与保留人物动机</h3>
+          <p>不同剪辑取向直接决定观感。纯爽感路线会大幅删减铺垫，适合碎片时间；保留人物动机的版本节奏稍慢，但人物弧光更完整，适合愿意连续追看的观众。</p>
+        </article>
+        <article class="news">
+          <div class="date">2026-11-22</div>
+          <h3>古装短剧的场景密度提升，实景比例提高</h3>
+          <p>古装题材在场景搭建上投入增加，古镇、院落等实景使用比例提升，画面质感改善后，观众对服装与道具细节的讨论也随之增多。</p>
+        </article>
+        <article class="news">
+          <div class="date">2026-11-18</div>
+          <h3>榜单之外，越来越多观众按情绪标签挑短剧</h3>
+          <p>“想爽一下”“想放松”“想动脑”成为新的选剧理由。按情绪而非类型选择，往往比追热门更不容易踩空。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>关于 51魔改免费短剧的常见问题</h2>
+          <p>点击问题即可展开查看解答，涉及更新、筛选、收藏与观看方式的疑问都在这里。</p>
+        </div>
+      </div>
+      <div class="faq" id="faqList">
+        <details>
+          <summary>51魔改免费短剧的片单多久更新一次？</summary>
+          <p>片单通常在每天上午批量更新，热门魔改短剧与新上线的免费短剧会同步进入列表，榜单则依据前一日的完播与收藏数据重新排序。</p>
+        </details>
+        <details>
+          <summary>观看免费短剧需要注册账号吗？</summary>
+          <p>不需要。筛选、搜索、收藏与点赞都在浏览器本地完成，收藏状态会保存在当前浏览器中，换设备后不会自动同步。</p>
+        </details>
+        <details>
+          <summary>搜索没有结果怎么办？</summary>
+          <p>请尝试用更短的关键词，例如“逆袭”“悬疑”，或输入片名中的两到三个字。也可以先点击题材标签缩小范围，再逐条浏览卡片简介。</p>
+        </details>
+        <details>
+          <summary>为什么同一题材的短剧节奏差别很大？</summary>
+          <p>魔改短剧的版本由不同剪辑方处理，铺垫删减比例不同，直接影响单集节奏。可以在选剧指南中按自己偏好的节奏类型挑选。</p>
+        </details>
+        <details>
+          <summary>收藏的短剧在哪里查看？</summary>
+          <p>在片单区域点亮收藏后，卡片按钮会保持已收藏状态；重新打开页面，在当前浏览器中仍可看到已收藏标记，便于快速找到上次追到一半的作品。</p>
+        </details>
+        <details>
+          <summary>如何推荐一部适合自己看的短剧？</summary>
+          <p>建议从情绪目标倒推题材：需要强爽感看逆袭，需要推理乐趣看悬疑，需要放松看古装轻喜剧，需要现实共鸣看都市线。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 交流 -->
+  <section id="talk" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">COMMUNITY</span>
+          <h2>观剧交流：说说你最近追的那一部</h2>
+          <p>把你正在追的魔改短剧写下来，也可以留下对某部片单的评价，会对其他观众很有帮助。</p>
+        </div>
+      </div>
+      <div class="comment-form">
+        <label for="commentInput" style="font-weight:700;color:var(--ink)">发表观剧感受</label>
+        <textarea id="commentInput" placeholder="例如：午夜便利店谜案的单元设定很有意思，第十集的反转值得二刷。"></textarea>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap;align-items:center">
+          <button class="btn btn-primary" type="button" id="postComment">发布评论</button>
+          <button class="act" type="button" id="shareBtn">分享本页</button>
+          <button class="act" type="button" id="copyBtn">复制链接</button>
+        </div>
+      </div>
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <span class="who">追更的阿哲</span><span class="when">2026-12-02</span>
+          <p>重整家族后我成了掌权人真的上头，三场谈判一场比一场狠，看完直接去收藏了。</p>
+        </div>
+        <div class="comment">
+          <span class="who">夜班小陈</span><span class="when">2026-12-01</span>
+          <p>午夜便利店谜案适合下班后看，单集短，但我已经记了好几个伏笔。</p>
+        </div>
+        <div class="comment">
+          <span class="who">古镇迷路的人</span><span class="when">2026-11-29</span>
+          <p>藏地古镇的第七扇门画面很舒服，节奏稍慢但人物立得住，喜欢古装探秘的可以排进去。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>51魔改免费短剧</h3>
+        <p style="font-size:.9rem;color:#a8b6e8">聚合魔改短剧合集与免费短剧在线观看，每日更新片单与热度榜单，帮助观众按题材与情绪高效选剧。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <p style="font-size:.9rem;display:grid;gap:.35rem">
+          <a href="#hot">热门魔改短剧</a>
+          <a href="#rank">追剧榜单</a>
+          <a href="#guide">选剧指南</a>
+          <a href="#news">短剧资讯</a>
+          <a href="#faq">常见问题</a>
+        </p>
+      </div>
+      <div>
+        <h3>题材入口</h3>
+        <p style="font-size:.9rem;display:grid;gap:.35rem">
+          <a href="#hot">逆袭魔改短剧</a>
+          <a href="#hot">悬疑免费短剧</a>
+          <a href="#hot">古装短剧合集</a>
+          <a href="#hot">都市短剧在线观看</a>
+          <a href="#hot">奇幻短剧片单</a>
+        </p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51魔改免费短剧 · 内容仅供演示与观看参考</span>
+      <span class="links"><a href="#top">返回顶部</a><a href="#faq">使用帮助</a><a href="#talk">观剧交流</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-btns">
+  <button class="fab" id="toTop" type="button" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="close" id="modalClose" type="button" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">投稿一部作品</h3>
+    <p style="font-size:.9rem;color:var(--ink-3)">把你觉得值得推荐的魔改短剧告诉我们，通过后会被加入每日更新片单。</p>
+    <form id="postForm">
+      <input type="text" id="postName" placeholder="作品名称" required>
+      <input type="text" id="postTag" placeholder="题材标签（如 悬疑）">
+      <button class="btn btn-primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51魔改免费短剧",
+  "alternateName": "51魔改免费短剧聚合站",
+  "url": "https://www.example.com/",
+  "description": "51魔改免费短剧聚合站，提供魔改短剧合集、免费短剧在线观看与每日更新榜单。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51魔改免费短剧"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"51魔改免费短剧的片单多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"片单通常每天上午批量更新，热门魔改短剧与新上线免费短剧同步进入列表，榜单依据前一日完播与收藏数据重新排序。"}},
+    {"@type":"Question","name":"观看免费短剧需要注册账号吗？","acceptedAnswer":{"@type":"Answer","text":"不需要注册。筛选、搜索、收藏与点赞均在浏览器本地完成，收藏状态保存在当前浏览器。"}},
+    {"@type":"Question","name":"搜索没有结果怎么办？","acceptedAnswer":{"@type":"Answer","text":"请尝试更短的关键词，或先点击题材标签缩小范围，再逐条浏览卡片简介。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('#chipRow .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dramaGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('siteSearchBtn');
+  var activeTag = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tag.indexOf(activeTag) > -1;
+      var kwOk = !keyword || title.indexOf(keyword) > -1 || text.indexOf(keyword) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword = (searchInput.value || '').trim().toLowerCase();
+    applyFilter();
+    if(keyword){
+      toast(keyword ? '已按“' + searchInput.value.trim() + '”筛选片单' : '已显示全部片单');
+      var hot = document.getElementById('hot');
+      if(hot) hot.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    keyword = (this.value || '').trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+        toast('已点赞，感谢支持');
+      }else{
+        numEl.textContent = Math.max(0, n - 1);
+        toast('已取消点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入追剧清单' : '已移出追剧清单');
+    });
+  });
+
+  /* 分享 / 复制 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title:'51魔改免费短剧', text:'发现一个魔改短剧合集与免费短剧片单的聚合站', url:url})
+        .then(function(){ toast('分享成功'); })
+        .catch(function(){ toast('可以直接复制页面链接分享'); });
+    }else{
+      toast('可直接复制页面链接分享给好友');
+    }
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 评论发布 */
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  document.getElementById('postComment').addEventListener('click', function(){
+    var val = (commentInput.value || '').trim();
+    if(!val){ toast('先写下你的观剧感受吧'); commentInput.focus(); return; }
+    var wrap = document.createElement('div');
+    wrap.className = 'comment';
+    var who = document.createElement('span');
+    who.className = 'who'; who.textContent = '热心观众';
+    var when = document.createElement('span');
+    when.className = 'when'; when.textContent = '刚刚';
+    var p = document.createElement('p');
+    p.textContent = val;
+    wrap.appendChild(who); wrap.appendChild(when); wrap.appendChild(p);
+    commentList.insertBefore(wrap, commentList.firstChild);
+    commentInput.value = '';
+    toast('评论已发布');
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  var postBtn = document.createElement('button');
+  postBtn.type = 'button';
+  postBtn.textContent = '✎';
+  postBtn.className = 'fab';
+  postBtn.setAttribute('aria-label','投稿一部作品');
+  postBtn.addEventListener('click', function(){ modal.classList.add('show'); });
+  document.querySelector('.float-btns').appendChild(postBtn);
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal){ modal.classList.remove('show'); } });
+  document.getElementById('postForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('postName').value.trim();
+    modal.classList.remove('show');
+    this.reset();
+    toast(name ? '已收到《' + name + '》的投稿' : '投稿已提交，感谢推荐');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现动画 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.08});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(l){ return document.querySelector(l.getAttribute('href')); }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(l){
+      l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
